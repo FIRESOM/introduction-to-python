@@ -1,0 +1,28 @@
+type: edu
+files:
+  - name: assignments.py
+    visible: true
+    placeholders:
+      - offset: 100
+        length: 2
+        placeholder_text: ???
+        initial_state:
+          length: 3
+          offset: 100
+        initialized_from_dependency: false
+        encrypted_possible_answer: ZnvxBNjCe5Nx5JO336bOBQ==
+        selected: true
+        status: Failed
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+feedback_link: https://docs.google.com/forms/d/e/1FAIpQLSfRlDlldKfuq-cHMNFfHMER61P1PRIan7KG6yp1GvaweDI7GA/viewform?usp=pp_url&entry.2103429047=Variables+/+Assignments
+status: Failed
+feedback:
+  message: "12.0 != 35.0 : The number variable has a wrong value. Make sure you use\
+    \ augmented assignment!"
+  time: "Wed, 01 Oct 2025 07:01:47 UTC"
+  expected: 12.0
+  actual: 35.0
+record: -1

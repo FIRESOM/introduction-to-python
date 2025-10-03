@@ -1,0 +1,2 @@
+variable = "uno"
+print(indefinido)
